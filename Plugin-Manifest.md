@@ -274,6 +274,3 @@ In your pages, use [`tessera.i18n`](Plugin-SDK#translations). The built-in [Text
 - the `__tessera/` path is reserved: Tessera serves the SDK there, so a plugin file placed in a `__tessera/` folder is never served
 
 File types served with the right MIME type: `.html`, `.js`, `.css`, `.json`, `.svg`, `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, `.woff`, `.woff2`. Anything else is served as binary data and won't be interpreted by the browser.
-
----
-*Source: [docs/plugins/manifest.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/manifest.md)*

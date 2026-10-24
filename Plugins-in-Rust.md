@@ -186,6 +186,3 @@ For the details of each call (limits, errors, return values), see [SDK](Plugin-S
 - Panics end up in the widget's console as `unreachable` errors. Return `Result` and show errors with `ui::toast` instead.
 - A release build of the example weighs about 140 KB. Keep `opt-level = "s"` and `lto = true`.
 - Heavy work still runs on the widget's thread: split long loops with `.await` points so the widget keeps answering Tessera's pings (see [Lifecycle](Plugin-Lifecycle)).
-
----
-*Source: [docs/plugins/rust.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/rust.md)*

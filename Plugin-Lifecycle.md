@@ -101,6 +101,3 @@ observer.observe(document.body);
 ```
 
 The iframe background is transparent: the panel background of Tessera shows through. Set a background on `body` only if you need one; Atrium's tokens (`var(--atrium-bg-card)`…) keep it consistent with the theme.
-
----
-*Source: [docs/plugins/lifecycle.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/lifecycle.md)*

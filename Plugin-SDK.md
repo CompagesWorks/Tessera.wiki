@@ -733,6 +733,3 @@ try {
 ## Low-level protocol
 
 The SDK is a thin layer over `postMessage`. Reimplementing it gains nothing: the parent page ignores any message that doesn't come from your iframe, and the same checks apply either way. The SDK also answers the [watchdog](Plugin-Sandbox#watchdog) pings automatically: a widget that doesn't load the SDK will be flagged as not responding.
-
----
-*Source: [docs/plugins/sdk.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/sdk.md)*

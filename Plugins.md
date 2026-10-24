@@ -88,6 +88,3 @@ npm run plugin -- pack my-plugin
 ## Compatibility
 
 This documentation covers the API of Tessera 0.1. The SDK has a single version: everything listed in [SDK](Plugin-SDK) is available as soon as `tessera.ready` resolves.
-
----
-*Source: [docs/plugins/README.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/README.md)*

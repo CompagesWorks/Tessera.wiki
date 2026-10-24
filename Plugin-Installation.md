@@ -60,6 +60,3 @@ When a development link's manifest gains a permission, the plugin shows "Needs r
 | verified copies | `plugins/<plugin id>/` in Tessera's user data |
 | activity log | `permissions.log` in Tessera's user data |
 | widget state | the project's layout, under `.tessera/` |
-
----
-*Source: [docs/plugins/installation.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/installation.md)*

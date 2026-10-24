@@ -54,6 +54,3 @@ Usual causes:
 - the SDK isn't loaded, or is loaded after a script that crashes.
 
 The widget runs in its own process, so a stuck widget does not freeze Tessera's UI.
-
----
-*Source: [docs/plugins/sandbox.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/sandbox.md)*

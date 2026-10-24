@@ -67,6 +67,3 @@ Remember that the widget [reloads on every layout change](Plugin-Lifecycle): the
 ## Logging
 
 `console.log` from your widget goes to the widget's own console, not Tessera's. For messages the user should see, use `tessera.ui.toast`, and keep them rare: a toast per error, not per retry.
-
----
-*Source: [docs/plugins/debugging.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/debugging.md)*

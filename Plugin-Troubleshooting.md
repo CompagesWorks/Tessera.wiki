@@ -70,6 +70,3 @@ See the [error table](Plugin-SDK#errors) in the SDK reference.
 - [ ] `tessera-plugin check` shows no warning
 - [ ] packed with `tessera-plugin pack`, installed once with **Install a package**, and it still works
 - [ ] no leftover dev files (`node_modules`, `.git`, source maps, notes)
-
----
-*Source: [docs/plugins/troubleshooting.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/troubleshooting.md)*

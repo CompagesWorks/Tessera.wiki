@@ -102,6 +102,3 @@ When a package is installed, Tessera:
 The package file is remembered as the source: "Reinstall from source" reads it again. A zip without `tessera-package.json` is refused: build packages with `tessera-plugin pack`.
 
 The hashes protect against a damaged or half-copied package. They do not prove who wrote it: signed packages will come with the plugin store.
-
----
-*Source: [docs/plugins/packaging.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/packaging.md)*

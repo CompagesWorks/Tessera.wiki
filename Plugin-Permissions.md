@@ -321,6 +321,3 @@ Every file access, network request, secret access, program run, permission chang
 
 - Every call a plugin makes, allowed or refused, is written to the permission journal (**Settings > Journal**). The user can filter it, export it as JSON or CSV and clear it.
 - Writes made with `fs.project.write` on the project folder (`writeText`, `writeBytes`, `remove`, `rename`) are kept in the project's undo history while Tessera is open, so the user can undo what a plugin did (`Ctrl+Alt+Z`, or **Change history** in the command palette). Files over 2 MB, folders, the private folder and outside folders are not tracked. An undo is refused if the file changed since.
-
----
-*Source: [docs/plugins/permissions.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/permissions.md)*

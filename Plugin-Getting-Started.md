@@ -138,6 +138,3 @@ When the plugin is ready:
 - Bump `version` in the manifest for every release.
 - Pack it: `npm run plugin -- pack my-plugin` writes a `.tessera-plugin` file. Whoever installs it uses **Install a package**: Tessera checks every file's hash, copies it, and refuses to run it if a file changes afterwards. See [Packaging](Plugin-Packaging) and [Installation and integrity](Plugin-Installation).
 - Go through the [pre-release checklist](Plugin-Troubleshooting#before-you-release).
-
----
-*Source: [docs/plugins/getting-started.md](https://github.com/CompagesWorks/Tessera/blob/main/docs/plugins/getting-started.md)*
