@@ -1,8 +1,8 @@
 # Tessera
 
-**Tessera** is a desktop app for making Super Smash Bros. Ultimate mods. It puts the tools modders already use (ARC extraction, model and material editing, PRC params, MSBT texts, audio, textures, UI layouts…) into one app, and lets you arrange them however you like.
+Tessera is a desktop app for making Super Smash Bros. Ultimate mods. It puts the tools modders already use (ARC extraction, model and material editing, PRC params, MSBT texts, audio, textures, UI layouts…) into one app, and lets you arrange them however you like.
 
-Every project gets its own workspace, built from **widgets**. Keep only the tools you need, side by side, in tabs or split panels. Everything else is a plugin, so the app can grow with new tools, including your own.
+Each project has its own workspace made of widgets, so you keep only the tools you need, side by side, in tabs or split panels. Apart from a few built-in widgets, every tool is a plugin, and you can write your own.
 
 ## Start here
 
@@ -19,5 +19,5 @@ Tessera plugins are small web pages (JavaScript, or Rust compiled to WebAssembly
 
 ## Community
 
-Help, suggestions, bug reports and news: **[join the Discord server](https://discord.gg/2zT5Rg46bG)**.
+For help, suggestions, bug reports and news, [join the Discord server](https://discord.gg/2zT5Rg46bG).
 Bugs can also be reported in [GitHub issues](https://github.com/CompagesWorks/Tessera/issues).

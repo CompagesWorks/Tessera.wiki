@@ -2,7 +2,7 @@
 
 ## Safe mode
 
-If Tessera does not start correctly, or a plugin or theme breaks the display, start it in **safe mode**: hold **Shift** while the splash screen loads plugins. Tessera also switches to safe mode by itself after failing to start twice in a row.
+If Tessera does not start correctly, or a plugin or theme breaks the display, start it in safe mode: hold **Shift** while the splash screen loads plugins. Tessera also switches to safe mode by itself after failing to start twice in a row.
 
 Safe mode starts without any plugin and lets you:
 

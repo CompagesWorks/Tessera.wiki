@@ -12,10 +12,10 @@ Projects can be tagged, sorted into collections and backed up.
 
 ## Workspace and widgets
 
-Opening a project shows its **workspace**. A workspace is made of panels, and each panel holds one or more **widgets** (tools).
+Opening a project shows its workspace. A workspace is made of panels, and each panel holds one or more widgets (tools).
 
 - In an empty panel, click **Add a widget**.
-- In edit mode, drag a widget from the **Widgets** drawer onto a panel: drop on an **edge** to split, in the **center** to add a tab. Click a widget to add it quickly.
+- In edit mode, drag a widget from the **Widgets** drawer onto a panel: drop on an edge to split, in the center to add a tab. Click a widget to add it quickly.
 - Create several workspace tabs per project (for example *Skin*, *Audio*, *Stage*), each with its own layout.
 
 Built-in widgets include the **Explorer** (project files), **Preview**, **Notes**, **Backups** and **Project info**. Every other tool is a plugin: see [Built-in tools](Built-in-Tools).
