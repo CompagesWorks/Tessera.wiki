@@ -8,7 +8,7 @@ Tessera runs on **Windows 10 and 11 (64-bit)**.
 
 ### "Windows protected your PC"
 
-The installer is not code-signed yet, so Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**. Only do this for an installer you downloaded from the official releases page.
+The installer is not signed, so Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**. Only do this for an installer you downloaded from the official releases page.
 
 ## First launch
 
